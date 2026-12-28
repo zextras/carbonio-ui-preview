@@ -67,8 +67,8 @@ importers:
         specifier: 4.1.12
         version: 4.1.12(vitest@4.1.12)
       '@zextras/carbonio-ui-configs':
-        specifier: 3.0.34
-        version: 3.0.34(@testing-library/dom@10.4.2)(typescript@5.9.3)
+        specifier: 3.0.35
+        version: 3.0.35(@testing-library/dom@10.4.2)(typescript@5.9.3)
       conventional-changelog-conventionalcommits:
         specifier: 9.3.1
         version: 9.3.1
@@ -1236,8 +1236,8 @@ packages:
       react: ^18.3.1
       react-dom: ^18.3.1
 
-  '@zextras/carbonio-ui-configs@3.0.34':
-    resolution: {integrity: sha512-MrXPGhdHxsZLS9EzYOlEDdPaz38nQCyNIjL13pY1FuOMheSNWFPzUY7mQYPmzt0cvWA556B9FFkvbHKjHwl5Tw==}
+  '@zextras/carbonio-ui-configs@3.0.35':
+    resolution: {integrity: sha512-y4RmuMKmTrMjkOMJbwkrCzDeDfi06HV8Wa8gZtzG2x+S7IWQeTmf/J5sqfM7qKaQWFJetX3mr2QwyF0zBjIXRw==}
     peerDependencies:
       typescript: '>=5.4.0 <6.1.0'
 
@@ -5050,8 +5050,8 @@ snapshots:
 
   '@typescript-eslint/project-service@8.56.1(typescript@5.9.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.56.1(typescript@5.9.3)
-      '@typescript-eslint/types': 8.56.1
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@5.9.3)
+      '@typescript-eslint/types': 8.77.0
       debug: 4.4.3
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -5059,8 +5059,8 @@ snapshots:
 
   '@typescript-eslint/project-service@8.70.0(typescript@5.9.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.70.0(typescript@5.9.3)
-      '@typescript-eslint/types': 8.70.0
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@5.9.3)
+      '@typescript-eslint/types': 8.77.0
       debug: 4.4.3
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -5359,7 +5359,7 @@ snapshots:
       react-datepicker: 7.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-dom: 18.3.1(react@18.3.1)
 
-  '@zextras/carbonio-ui-configs@3.0.34(@testing-library/dom@10.4.2)(typescript@5.9.3)':
+  '@zextras/carbonio-ui-configs@3.0.35(@testing-library/dom@10.4.2)(typescript@5.9.3)':
     dependencies:
       '@typescript-eslint/eslint-plugin': 8.70.0(@typescript-eslint/parser@8.70.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
       '@typescript-eslint/parser': 8.70.0(eslint@8.57.1)(typescript@5.9.3)
